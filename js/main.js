@@ -96,7 +96,7 @@ const translations = {
     paraguayGames: "Juegos de Paraguay",
     docs: "Documentación",
     powerballDesc:
-      "Simulación de Powerball (EE.UU.): 5 bolas blancas (1–69) + 1 Powerball roja (1–26), $2 por boleto (precio 2026). Sorteos cada lunes/miércoles/sábado — 156 al año. El pozo arranca en $20M y acumula hasta que cae; el récord histórico es $2.04B. Compra 100 boletos por sorteo hasta ganar el pozo — luego reporta lo gastado vs. lo ganado y el desglose por nivel de premio.",
+      "Simula jugar al Powerball de EE. UU. (5 números del 1 al 69 y 1 Powerball del 1 al 26, a $2 el boleto, en 156 sorteos al año los lunes, miércoles y sábados, con un pozo que arranca en $20M y acumula hasta $2.04B) comprando 100 boletos por sorteo hasta ganar el pozo mayor, y al final muestra lo gastado, lo ganado y el detalle de cada premio.",
     telebingoDesc:
       "Telebingo de Canal 9 TV Cerro Corá (GAMBLING S.A. / Conajzar): cartones con números 01–25. Sorteos GRANDIOSO, PODEROSO y DOBLE CHANCE — 12, 12 y 15 bolillas respectivamente, con premios por nivel y solo el nivel más alto paga por sorteo.",
     seneteDesc:
