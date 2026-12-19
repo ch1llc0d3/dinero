@@ -276,6 +276,18 @@ pre,
   line-height: 1.35;
 }
 
+.fact-label-emoji,
+.stat-label-emoji {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3em;
+}
+
+.stat-emoji {
+  flex: none;
+  line-height: 1;
+}
+
 /* ---------- config + presets ---------- */
 .sim-config {
   display: flex;
